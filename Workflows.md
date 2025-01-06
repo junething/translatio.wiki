@@ -1,7 +1,7 @@
 Translatio is an open source tool for internationalization and localization of WordPress based websites. Translatio provides two translation workflows:
 
-* [Live translation workflow](##Configure Translatio for Live Translation workflow)
-* [Full professional translation workflow(##Configure Translatio for the Full Translation workflow)
+* [Live translation workflow](##onfigure-translatio-for-live-translation-workflow)
+* [Full professional translation workflow(##configure-translatio-for-the-full-translation-workflow)
 
 Live translation workflow provides instant translation based on the Google Translate engine. Simply configure the extra languages you want to support through the intuitive setup interface, save, and then you are done.
 
